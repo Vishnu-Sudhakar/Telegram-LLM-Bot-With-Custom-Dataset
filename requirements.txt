@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+chromadb
+google-generativeai
+pdfplumber
+python-docx
+openpyxl
+tiktoken
+requests
+python-multipart

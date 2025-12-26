@@ -1,0 +1,4 @@
+1. cd rag_telegram_bot
+2. Activate venv
+3. Set GEMINI_API_KEY
+4. Run python test_pdf.py
